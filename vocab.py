@@ -119,6 +119,7 @@ def index_page():
         f"<p><a class=btn href=\"{esc(BOOKMARKLET)}\">📖 単語を保存</a></p>"
         "<p class=muted>使い方: Web ページで単語を選択 → ブックマークをクリック → 意味を入れて保存。"
         "このサーバー (<code>python3 vocab.py serve</code>) を起動しておく必要があります。</p>"
+        "<p><a href='/add'>＋ 単語を追加する</a></p>"
         "<p><a href='/export'>Anki 用に書き出す</a></p>"
         f"<table>{trs}</table>",
         themed=True,
